@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-The official JavaScript SDK for [DuckBug.io](https://duckbug.io) - a flexible logging and error tracking platform.
+The official JavaScript SDK for [DuckBug.io](https://duckbug.io) - a flexible logging and [error tracking](https://duckbug.io/en/error-tracking/) platform.
 
 ## Installation
 
